@@ -1,0 +1,272 @@
+{
+  "df43900a1b3099f962227eda8c5f2e7e6aa5b3f9f4ea2c01f238c4c5f1cf731f": {
+    "source": "brookside-plumbing-receipt-r-55821.png",
+    "output": {
+      "document_type": "receipt",
+      "supplier": {
+        "name": "Brookside Plumbing Supplies (sample)",
+        "vat_number": "GB 735 1904 38",
+        "address": "88 Canal Street, Brookside, BS9 4QT"
+      },
+      "invoice_number": "R-55821",
+      "issue_date": "2026-11-14",
+      "due_date": null,
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "15mm copper pipe 3m",
+          "quantity": 4,
+          "unit_price": 11.5,
+          "vat_rate": 20,
+          "net": 46.0,
+          "vat": 9.2,
+          "gross": 55.2
+        },
+        {
+          "description": "15mm compression elbow",
+          "quantity": 10,
+          "unit_price": 1.35,
+          "vat_rate": 20,
+          "net": 13.5,
+          "vat": 2.7,
+          "gross": 16.2
+        },
+        {
+          "description": "PTFE tape 12m",
+          "quantity": 3,
+          "unit_price": 0.9,
+          "vat_rate": 20,
+          "net": 2.7,
+          "vat": 0.54,
+          "gross": 3.24
+        },
+        {
+          "description": "Radiator valve set (pair)",
+          "quantity": 2,
+          "unit_price": 14.99,
+          "vat_rate": 20,
+          "net": 29.98,
+          "vat": 6.0,
+          "gross": 35.98
+        }
+      ],
+      "totals": {
+        "net": 92.18,
+        "vat": 18.44,
+        "gross": 110.62
+      },
+      "payment": {
+        "method": "Card",
+        "sort_code": null,
+        "account_number": null,
+        "reference": null,
+        "terms": null
+      },
+      "confidence": 0.93,
+      "notes": []
+    }
+  },
+  "cc62c68bd45ae2f8024d131dfb3cadd56e5bd43df0846591e5192f258fce2dee": {
+    "source": "harbour-timber-inv-2291.pdf",
+    "output": {
+      "document_type": "invoice",
+      "supplier": {
+        "name": "Harbour Timber & Fixings Ltd (sample)",
+        "vat_number": "GB 123 4567 82",
+        "address": "Quay Road, Harbourside, HB2 7LP"
+      },
+      "invoice_number": "INV-2291",
+      "issue_date": "2026-11-18",
+      "due_date": "2026-12-18",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Treated decking board 32x144mm 3.6m",
+          "quantity": 40,
+          "unit_price": 12.4,
+          "vat_rate": 20,
+          "net": 496.0,
+          "vat": 99.2,
+          "gross": 595.2
+        },
+        {
+          "description": "Decking screws 4.5x60mm, box of 500",
+          "quantity": 6,
+          "unit_price": 18.75,
+          "vat_rate": 20,
+          "net": 112.5,
+          "vat": 22.5,
+          "gross": 135.0
+        },
+        {
+          "description": "Joist hanger 47mm",
+          "quantity": 30,
+          "unit_price": 2.1,
+          "vat_rate": 20,
+          "net": 63.0,
+          "vat": 12.6,
+          "gross": 75.6
+        }
+      ],
+      "totals": {
+        "net": 716.5,
+        "vat": 143.3,
+        "gross": 859.8
+      },
+      "payment": {
+        "method": "BACS bank transfer",
+        "sort_code": "65-43-21",
+        "account_number": "00098765",
+        "reference": "INV-2291",
+        "terms": "30 days"
+      },
+      "confidence": 0.95,
+      "notes": [
+        "The printed subtotal 716.50 does not equal the sum of the lines (671.50)."
+      ]
+    }
+  },
+  "a923890541c18073b5db042700c894b3a4dfb5900542bc459d392169475d2923": {
+    "source": "kestrel-electrical-inv-0077.pdf",
+    "output": {
+      "document_type": "invoice",
+      "supplier": {
+        "name": "Kestrel Electrical Wholesale (sample)",
+        "vat_number": "GB 987 6543 21",
+        "address": "5 Falcon Way, Kestrel Park, KP3 9DD"
+      },
+      "invoice_number": "INV-0077",
+      "issue_date": "2026-11-21",
+      "due_date": "2026-12-21",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "2.5mm twin & earth cable, 100m drum",
+          "quantity": 2,
+          "unit_price": 68.0,
+          "vat_rate": 20,
+          "net": 136.0,
+          "vat": 27.2,
+          "gross": 163.2
+        },
+        {
+          "description": "Consumer unit, 10-way dual RCD",
+          "quantity": 1,
+          "unit_price": 89.5,
+          "vat_rate": 20,
+          "net": 89.5,
+          "vat": 18.9,
+          "gross": 108.4
+        },
+        {
+          "description": "Fire-rated LED downlight",
+          "quantity": 12,
+          "unit_price": 7.25,
+          "vat_rate": 20,
+          "net": 87.0,
+          "vat": 17.4,
+          "gross": 104.4
+        },
+        {
+          "description": "Wiring regulations guide (book)",
+          "quantity": 1,
+          "unit_price": 32.0,
+          "vat_rate": 0,
+          "net": 32.0,
+          "vat": 0.0,
+          "gross": 32.0
+        }
+      ],
+      "totals": {
+        "net": 344.5,
+        "vat": 63.5,
+        "gross": 408.0
+      },
+      "payment": {
+        "method": "BACS bank transfer",
+        "sort_code": "11-22-33",
+        "account_number": "00055501",
+        "reference": "KEW-0077",
+        "terms": "30 days end of month"
+      },
+      "confidence": 0.94,
+      "notes": []
+    }
+  },
+  "1bb0d37a480df17f4761ca291ca535d4f795711cba14210bf67e3813d9683a3c": {
+    "source": "northfield-building-supplies-inv-10482.pdf",
+    "output": {
+      "document_type": "invoice",
+      "supplier": {
+        "name": "Northfield Building Supplies Ltd (sample)",
+        "vat_number": "GB 482 6193 27",
+        "address": "Unit 4, Mill Lane Trade Park, Northfield, NF1 2AB"
+      },
+      "invoice_number": "INV-10482",
+      "issue_date": "2026-11-03",
+      "due_date": "2026-12-03",
+      "currency": "GBP",
+      "line_items": [
+        {
+          "description": "Portland cement 25kg bag",
+          "quantity": 40,
+          "unit_price": 6.85,
+          "vat_rate": 20,
+          "net": 274.0,
+          "vat": 54.8,
+          "gross": 328.8
+        },
+        {
+          "description": "Sharp sand, bulk bag 850kg",
+          "quantity": 3,
+          "unit_price": 52.0,
+          "vat_rate": 20,
+          "net": 156.0,
+          "vat": 31.2,
+          "gross": 187.2
+        },
+        {
+          "description": "C24 treated timber 47x100mm 4.8m",
+          "quantity": 24,
+          "unit_price": 9.45,
+          "vat_rate": 20,
+          "net": 226.8,
+          "vat": 45.36,
+          "gross": 272.16
+        },
+        {
+          "description": "Plasterboard 12.5mm 2400x1200",
+          "quantity": 30,
+          "unit_price": 8.2,
+          "vat_rate": 20,
+          "net": 246.0,
+          "vat": 49.2,
+          "gross": 295.2
+        },
+        {
+          "description": "Delivery - tail-lift vehicle",
+          "quantity": 1,
+          "unit_price": 35.0,
+          "vat_rate": 20,
+          "net": 35.0,
+          "vat": 7.0,
+          "gross": 42.0
+        }
+      ],
+      "totals": {
+        "net": 937.8,
+        "vat": 187.56,
+        "gross": 1125.36
+      },
+      "payment": {
+        "method": "BACS bank transfer",
+        "sort_code": "12-34-56",
+        "account_number": "00012345",
+        "reference": "INV-10482",
+        "terms": "30 days from invoice date"
+      },
+      "confidence": 0.97,
+      "notes": []
+    }
+  }
+}

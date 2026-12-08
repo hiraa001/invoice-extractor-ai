@@ -1,0 +1,3 @@
+# Samples are matched by SHA-256 in demo mode: never convert their line endings.
+*.pdf binary
+*.png binary
