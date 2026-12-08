@@ -3,7 +3,6 @@
 Read supplier invoices and receipts (PDF or photo) with Claude's vision, check the numbers, and
 export clean data your accounts software can import.
 
-[![CI](https://github.com/hiraa001/invoice-extractor-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/hiraa001/invoice-extractor-ai/actions/workflows/ci.yml)
 ![Python 3.11 | 3.12](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
